@@ -21,3 +21,11 @@ No nosso terceiro teste, após algumas tentativas conseguimos aplicar corretamen
 
 ![Testando branchs](https://i.imgur.com/wWBEjP9.png)
 Resultado da simulação do programa do terceiro teste.
+
+### 4º Teste:
+No quarto teste, testamos a função branch saltando várias linhas no programa. O programa é praticamente o mesmo do teste 3, porém com a diferença de que o branch, ao invés de saltar apenas uma linha, salta múltiplas.
+
+![Testando branchs](https://i.imgur.com/9NnjQ1r.png)
+Resultado da simulação do programa do quarto teste.
+
+ 
