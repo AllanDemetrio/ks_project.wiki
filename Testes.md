@@ -15,4 +15,9 @@ Já no segundo teste, tivemos como objetivo testar as operações da ULA estavam
 
 ![Testando a ULA]( https://i.imgur.com/lojEyLC.png)
 Resultado da simulação do programa do segundo teste.
- 
+
+### 3º Teste:
+No nosso terceiro teste, após algumas tentativas conseguimos aplicar corretamente os branchs condicionais (bneg,bzero), assim testando também as flags de "zero" e "negative", testando junto com nossas funções de ADD e SUB.
+
+![Testando branchs](https://i.imgur.com/wWBEjP9.png)
+Resultado da simulação do programa do terceiro teste.
